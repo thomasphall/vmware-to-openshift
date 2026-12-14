@@ -19,6 +19,6 @@ python3 wave.py sample.csv --window 90 --other 22 --reserve 10
 
 ![Example run](example.png)
 
-[Field guide](https://blog.thall.site/posts/vmware-precopy-rosa-cutover/) · [Thomas Hall](https://github.com/thomasphall)
+[Field guide](https://thomasphall.github.io/posts/vmware-precopy-rosa-cutover/) · [Thomas Hall](https://github.com/thomasphall)
 
 Personal project. Linked articles and excerpts by Thomas Hall are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
