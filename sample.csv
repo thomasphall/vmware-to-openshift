@@ -1,0 +1,4 @@
+batch,vm,delta_gib,mib_s
+1,web,30,64
+1,api,12,48
+2,batch,15,32
