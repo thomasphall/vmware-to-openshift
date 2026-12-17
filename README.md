@@ -2,6 +2,10 @@
 
 Test a migration wave against its outage window using final deltas and per-VM throughput. Includes a 24-point production readiness workbook.
 
+## What this proves
+
+That a migration wave can be checked against its outage window before cutover: `wave.py` estimates the final-delta copy for each sequential batch from per-VM throughput, adds per-batch overhead and a reserve, reports the margin against the window, and exits with code 2 when the wave does not fit.
+
 ```mermaid
 flowchart TD
   A[Inventory] --> B[Parallel batches]
@@ -22,3 +26,7 @@ python3 wave.py sample.csv --window 90 --other 22 --reserve 10
 [Field guide](https://thomasphall.github.io/posts/vmware-precopy-rosa-cutover/) · [Thomas Hall](https://github.com/thomasphall)
 
 Personal project. Linked articles and excerpts by Thomas Hall are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## License
+
+Code in this repository is licensed under the [Apache License 2.0](LICENSE).
